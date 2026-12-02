@@ -1,0 +1,29 @@
+{
+  "_doc": "EXAMPLE ONLY -- placeholder org names. Copy to ~/.claude/sf-org-tiers.json and replace with your own, or just run /sf-org-guard:init. Keys are aliases AND usernames. Unknown org => blocked (fail closed). Tiers: free = deploy without asking, confirm = ask first, blocked = never (run it yourself in your own terminal).",
+
+  "free": {
+    "my-dev-ed": "Personal Dev Edition -- no client data",
+    "me@example.com": "my-dev-ed",
+    "my-playground": "Trailhead playground",
+    "me@curious-otter-123.com": "my-playground"
+  },
+
+  "confirm": {
+    "acme-dev": "Acme dev sandbox",
+    "me@acme.com.dev": "acme-dev",
+    "acme-qa": "Acme partial sandbox",
+    "me@acme.com.partial": "acme-qa"
+  },
+
+  "blocked": {
+    "acme-prod": "Acme PRODUCTION",
+    "me@acme.com": "acme-prod",
+
+    "acme-uat": "Acme UAT -- deploys go through the release process, not from an editor",
+    "acmeuat": "acme-uat (stale alias spelling, kept here so a typo still lands in blocked)",
+    "me@acme.com.uat": "acme-uat",
+
+    "oldclient-dev": "OFF PROJECT -- no reason to write to it",
+    "me@oldclient.com.dev": "oldclient-dev"
+  }
+}

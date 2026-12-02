@@ -98,6 +98,24 @@ This template lists two bundled skills and several optional extensions. Each ent
 - **Use it:** Invoke `/prompt-master`, then describe the target AI tool and the prompt you need.
 - **Source:** [Prompt Master repository](https://github.com/nidhinjs/prompt-master)
 
+## Plugins
+
+### sf-org-guard
+
+- **What it does:** Checks every `sf`/`sfdx` write command (deploy, delete, data load, anonymous Apex, package install) against your own org tier map before it runs. `free` orgs run, `confirm` orgs ask first, `blocked` orgs are refused, and any org not in the map is refused as if it were production. Reads such as `sf org list`, `sf project retrieve` and `sf data query` are not gated. Covers both the Bash and PowerShell tools.
+- **Use it when:** Claude Code works in a Salesforce project with client sandboxes or production authenticated on the same machine.
+- **Setup:** Needs `python3` on PATH (on Windows, the python.org installer gives `python` and `py` but not `python3`; see the plugin README). In Claude Code, with this repository cloned:
+
+	```text
+	/plugin marketplace add /path/to/this-repo/plugins/sf-org-guard
+	/plugin install sf-org-guard@sf-org-guard
+	```
+
+	Then run `/sf-org-guard:init` to build `~/.claude/sf-org-tiers.json`. Until that file exists, every `sf` write is refused.
+- **Use it:** Runs automatically on every shell command. To check it, run `python3 plugins/sf-org-guard/hooks/sf-org-guard.py --selftest`, then follow the canary step in the plugin README.
+- **Author:** Ram Prasad Bommaganty
+- **Source:** [`plugins/sf-org-guard`](plugins/sf-org-guard/README.md)
+
 ## MCP Server
 
 ### Codebase Memory 
