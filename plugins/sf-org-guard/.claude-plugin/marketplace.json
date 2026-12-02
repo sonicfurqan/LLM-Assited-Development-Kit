@@ -1,0 +1,16 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "sf-org-guard",
+  "description": "Salesforce deploy safeguards for Claude Code.",
+  "owner": {
+    "name": "sf-org-guard"
+  },
+  "plugins": [
+    {
+      "name": "sf-org-guard",
+      "description": "Gates sf/sfdx writes by target-org blast radius. Unclassified orgs are refused.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

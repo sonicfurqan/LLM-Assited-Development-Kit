@@ -1,0 +1,6 @@
+{
+  "name": "sf-org-guard",
+  "version": "1.0.0",
+  "description": "Gates every sf/sfdx write command by target-org blast radius. Fails closed: an unclassified org is treated as production and refused.",
+  "hooks": "./hooks/hooks.json"
+}
