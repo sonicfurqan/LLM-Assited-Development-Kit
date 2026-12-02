@@ -113,7 +113,6 @@ This template lists two bundled skills and several optional extensions. Each ent
 
 	Then run `/sf-org-guard:init` to build `~/.claude/sf-org-tiers.json`. Until that file exists, every `sf` write is refused.
 - **Use it:** Runs automatically on every shell command. To check it, run `python3 plugins/sf-org-guard/hooks/sf-org-guard.py --selftest`, then follow the canary step in the plugin README.
-- **Author:** Ram Prasad Bommaganty
 - **Source:** [`plugins/sf-org-guard`](plugins/sf-org-guard/README.md)
 
 ## MCP Server

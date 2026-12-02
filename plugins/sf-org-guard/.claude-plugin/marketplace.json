@@ -3,7 +3,7 @@
   "name": "sf-org-guard",
   "description": "Salesforce deploy safeguards for Claude Code.",
   "owner": {
-    "name": "Ram Prasad Bommaganty"
+    "name": "sf-org-guard"
   },
   "plugins": [
     {
